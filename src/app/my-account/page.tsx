@@ -167,10 +167,7 @@ function MyAccountContent() {
 
   const handleWhatsAppClick = (e: React.MouseEvent) => {
     e.preventDefault();
-    toast({
-      title: "Support Notification",
-      description: "WhatsApp Support is temporary unavailable. Please use Telegram.",
-    });
+    window.open("https://wa.me/16693268629", "_blank");
   };
 
   useEffect(() => {
@@ -504,7 +501,7 @@ function MyAccountContent() {
                   </SheetHeader>
                   <div className="flex flex-col gap-4 p-4">
                     <Link href="/" className="text-gray-700 dark:text-gray-300 hover:text-primary py-2 rounded-md text-base font-medium transition-colors">Home</Link>
-                    <Link href="/services" className="text-gray-700 dark:text-gray-300 hover:text-primary py-2 rounded-md text-base font-medium transition-colors ring-1 ring-inset ring-primary">Services</Link>
+                    <Link href="/services" className="text-gray-700 dark:text-gray-300 hover:text-primary py-2 rounded-md text-base font-medium transition-colors">Services</Link>
                     {user && (
                         <Link href="/my-account" className="text-gray-700 dark:text-gray-300 hover:text-primary py-2 rounded-md text-base font-medium transition-colors">My Account</Link>
                     )}
@@ -1132,7 +1129,7 @@ function MyAccountContent() {
                     </div>
                   )}
 
-                  <Alert className="bg-yellow-50 dark:bg-yellow-950/20 border-yellow-100 dark:border-border rounded-xl">
+                  <Alert className="bg-yellow-50 dark:bg-green-950/20 border-yellow-100 dark:border-border rounded-xl">
                       <AlertDescription className="text-[10px] text-center text-yellow-800 dark:text-yellow-300 font-medium">
                           Payments made within the timer will be automatically applied.
                       </AlertDescription>
@@ -1334,7 +1331,7 @@ function MyAccountContent() {
                             </a>
                         </li>
                         <li className='block'>
-                            <a href="https://t.me/wa.me/message/3P756XIQM4YAI1" target="_blank" rel="noopener noreferrer" className="inline-flex items-center hover:text-white">
+                            <a href="https://wa.me/16693268629" target="_blank" rel="noopener noreferrer" className="inline-flex items-center hover:text-white">
                                 <Image src="https://i.postimg.cc/0NsBwhhG/Screenshot-2025-11-29-at-11-01-37.png" alt="Telegram" width={18} height={18} className="mr-2" />
                                 Technician
                             </a>

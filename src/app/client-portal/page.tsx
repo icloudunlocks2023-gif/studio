@@ -1373,14 +1373,14 @@ function DeviceCheckContent() {
                                 
                                 {(!selectedMethod || selectedMethod.type === 'crypto') && (
                                     <div className="space-y-3 pt-2">
-                                        <Alert className="bg-yellow-50 dark:bg-yellow-950/20 border-yellow-100 py-2 rounded-xl">
+                                        <Alert className="bg-yellow-50 dark:bg-blue-950/20 border-yellow-100 py-2 rounded-xl">
                                             <AlertDescription className="text-[10px] text-center text-yellow-800 dark:text-yellow-300 font-medium">
                                                 Payments made within the timer will be automatically applied.
                                             </AlertDescription>
                                         </Alert>
                                         
                                         <div className="px-5 py-3 bg-red-50 dark:bg-red-950/20 border border-red-100 rounded-2xl">
-                                           <p className="text-[10px] text-red-700 dark:text-red-300 leading-tight text-center font-bold">
+                                           <p className="text-[11px] text-red-700 dark:text-red-300 leading-tight text-center font-bold">
                                              ⚠️ Clicking “I Paid” button without making payment or without prior communication with support account may be restricted and certain features will be limited.
                                            </p>
                                         </div>
