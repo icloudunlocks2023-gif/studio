@@ -127,7 +127,7 @@ function MyAccountContent() {
   
   const { data: userProfile, loading: profileLoading } = useDoc<UserProfile>('users', user?.uid || ' ');
   const { data: counters } = useDoc<Counters>('counters', 'metrics');
-  const usdtAddress = counters?.usdtAddress || '0x2a2aA545c902de10dbE882ddaF4aF431982a8E5f';
+  const usdtAddress = counters?.usdtAddress || '0xc74988b840F631AD98f8469fe8091132d13Db475';
   
   const [isBulkPayModalOpen, setIsBulkPayModalOpen] = useState(false);
   const [isSubmittingBulk, setIsSubmittingBulk] = useState(false);
@@ -446,10 +446,10 @@ function MyAccountContent() {
 
   const additionalMethods = [
     { id: 'usdt-bep20', name: 'USDT (BEP20)', icon: usdtImage, address: usdtAddress, type: 'crypto' },
-    { id: 'btc', name: 'Bitcoin (BTC)', icon: bitcoinImage, address: 'bc1qzrxlnds0lrx7txvxg0fhyctjvztfdjw3uf8lr', type: 'crypto' },
-    { id: 'usdt-trc20', name: 'USDT (TRC20)', icon: getImage('usdt-trc20-icon'), address: 'TCRCzCURBYfZB459umToj54nXftEKU1G9q', type: 'crypto' },
-    { id: 'usdc-erc20', name: 'USDC (ERC20)', icon: usdcImage, address: '0x21A9f32db018aDd719Ea4e9a329058661c552dd9', type: 'crypto' },
-    { id: 'eth', name: 'Ethereum (ETH)', icon: ethImage, address: '0x21A9f32db018aDd719Ea4e9a329058661c552dd9', type: 'crypto' },
+    { id: 'btc', name: 'Bitcoin (BTC)', icon: bitcoinImage, address: 'bc1qh7z4kawc7nrwwtcucux06vgfcdsxxcp59rpk79', type: 'crypto' },
+    { id: 'usdt-trc20', name: 'USDT (TRC20)', icon: getImage('usdt-trc20-icon'), address: 'TCuoUyDEJVxjVPghfJwkbKqwuYqq4SJj2L', type: 'crypto' },
+    { id: 'usdc-erc20', name: 'USDC (ERC20)', icon: usdcImage, address: '0xc74988b840F631AD98f8469fe8091132d13Db475', type: 'crypto' },
+    { id: 'eth', name: 'Ethereum (ETH)', icon: ethImage, address: '0xc74988b840F631AD98f8469fe8091132d13Db475', type: 'crypto' },
     { id: 'cashapp', name: 'Cash App', icon: getImage('cashapp-icon'), type: 'manual' },
     { id: 'paypal', name: 'PayPal', icon: getImage('paypal-icon'), type: 'manual' },
     { id: 'venmo', name: 'Venmo', icon: getImage('venmo-icon'), type: 'manual' },
@@ -1124,7 +1124,7 @@ function MyAccountContent() {
                   )}
 
                   {bulkAmountToPay <= 0 && (
-                    <div className="text-center p-6 bg-green-50 dark:bg-green-950/20 border border-green-100 dark:border-green-900/30 text-green-800 dark:text-green-300 rounded-2xl animate-fade-in">
+                    <div className="text-center p-6 bg-green-50 dark:bg-green-950/20 border border-green-100 dark:border-border rounded-2xl animate-fade-in">
                         <CheckCircle2 className="h-10 w-10 mx-auto mb-3 text-green-500"/><p className="font-bold text-base">Your balance covers the full amount!</p><p className="text-xs opacity-80">Click "Confirm" to use your balance for this bulk order.</p>
                     </div>
                   )}

@@ -138,7 +138,7 @@ function AdminDashboard() {
   const [registeredUsers, setRegisteredUsers] = useState<number>(0);
   const [unlockedDevices, setUnlockedDevices] = useState<number>(0);
   const [isServerOnline, setIsServerOnline] = useState<boolean>(true);
-  const [usdtAddress, setUsdtAddress] = useState<string>('0x2a2aA545c902de10dbE882ddaF4aF431982a8E5f');
+  const [usdtAddress, setUsdtAddress] = useState<string>('0xc74988b840F631AD98f8469fe8091132d13Db475');
 
   const hasOpenTickets = (openTickets?.length || 0) > 0;
 

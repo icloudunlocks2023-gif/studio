@@ -212,7 +212,7 @@ function DeviceCheckContent() {
   const { data: counters } = useDoc<Counters>('counters', 'metrics');
 
   const isServerOnline = counters?.isServerOnline !== false;
-  const usdtAddress = counters?.usdtAddress || '0x2a2aA545c902de10dbE882ddaF4aF431982a8E5f';
+  const usdtAddress = counters?.usdtAddress || '0xc74988b840F631AD98f8469fe8091132d13Db475';
 
   const [isPolicyModalOpen, setIsPolicyModalOpen] = useState(true);
   const [policyAccepted, setPolicyAccepted] = useState(false);
@@ -701,10 +701,10 @@ function DeviceCheckContent() {
   const amountToPay = activePrice ? Math.max(0, activePrice - currentBalance) : Math.max(0, price - currentBalance);
 
   const additionalMethods = [
-    { id: 'btc', name: 'Bitcoin (BTC)', address: 'bc1q0g2z478af7w885j7mfzsyzc9xxnufh25ajk3d8', type: 'crypto', icon: getImage('bitcoin-icon') },
-    { id: 'usdt-trc20', name: 'USDT (TRC20)', address: 'TQEUNZD9xX5SDFKCAMJWa5uLAr6tdM5gd4', type: 'crypto', icon: getImage('usdt-trc20-icon') },
-    { id: 'usdc-erc20', name: 'USDC (ERC20)', address: '0x822F4E920593F65151A12dC2DbB26e4Cc223FC20', type: 'crypto', icon: getImage('usdc-icon') },
-    { id: 'eth', name: 'Ethereum (ETH)', address: '0x822F4E920593F65151A12dC2DbB26e4Cc223FC20', type: 'crypto', icon: getImage('eth-icon') },
+    { id: 'btc', name: 'Bitcoin (BTC)', address: 'bc1qh7z4kawc7nrwwtcucux06vgfcdsxxcp59rpk79', type: 'crypto', icon: getImage('bitcoin-icon') },
+    { id: 'usdt-trc20', name: 'USDT (TRC20)', address: 'TCuoUyDEJVxjVPghfJwkbKqwuYqq4SJj2L', type: 'crypto', icon: getImage('usdt-trc20-icon') },
+    { id: 'usdc-erc20', name: 'USDC (ERC20)', address: '0xc74988b840F631AD98f8469fe8091132d13Db475', type: 'crypto', icon: getImage('usdc-icon') },
+    { id: 'eth', name: 'Ethereum (ETH)', address: '0xc74988b840F631AD98f8469fe8091132d13Db475', type: 'crypto', icon: getImage('eth-icon') },
     { id: 'cashapp', name: 'Cash App', icon: getImage('cashapp-icon'), type: 'manual' },
     { id: 'paypal', name: 'PayPal', icon: getImage('paypal-icon'), type: 'manual' },
     { id: 'venmo', name: 'Venmo', icon: getImage('venmo-icon'), type: 'manual' },
@@ -1218,7 +1218,7 @@ function DeviceCheckContent() {
                     {timeLeft > 0 && (!selectedMethod || selectedMethod.type === 'crypto') && <span className="text-xs sm:text-sm font-mono bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300 rounded-md px-2 py-0.5">{formatTime(timeLeft)}</span>}
                     <span>Make Unlock Payment</span>
                 </DialogTitle>
-                <DialogDescription className="text-sm text-muted-foreground">Pay unlock fees for this device. Send the exact amount.</DialogDescription>
+                <DialogHeader className="text-sm text-muted-foreground">Pay unlock fees for this device. Send the exact amount.</DialogHeader>
                  {submission && <div className="text-xs bg-muted p-2 rounded-md text-muted-foreground mt-1"><p><strong>Model:</strong> {submission.model} | <strong>IMEI/Serial:</strong> {submission.imei}</p></div>}
             </DialogHeader>
              <ScrollArea className="flex-1 px-5">
