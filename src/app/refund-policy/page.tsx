@@ -226,7 +226,7 @@ export default function RefundPolicyPage() {
                             </a>
                         </li>
                         <li className='block'>
-                           <a href="https://wa.me/16693268629" target="_blank" rel="noopener noreferrer" className="inline-flex items-center hover:text-white">
+                           <a href="https://wa.me/message/6HWW5EMKROC3B1" target="_blank" rel="noopener noreferrer" className="inline-flex items-center hover:text-white">
                                 {whatsappIcon && <Image src={whatsappIcon.imageUrl} alt="WhatsApp" width={18} height={18} className="mr-2" />}
                                 WhatsApp
                             </a>
